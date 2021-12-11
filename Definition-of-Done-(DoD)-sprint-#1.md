@@ -3,7 +3,7 @@
 - [x] **Kod jest pod kontrolą systemu zarządzania wersjami (Github) i prowadzący ma do niego dostęp**
 - [ ] **Kod określający inkrement produktu jest oznaczony w repozytorium (tag = numer wersji) oraz odpowiednia wersja w pom.xml**
 - [ ] **Aplikacja buduje się w sposób automatyczny (kompilacja, stworzenie paczki do dystrybucji - np. jar)**
-- [ ] **Skonfigurowano środowisko ciągłej integracji i prowadzący ma do niego dostęp (serwer CI reaguje na zmiany w repozytorium kodu i uruchamia proces budowania)**
+- [x] **Skonfigurowano środowisko ciągłej integracji i prowadzący ma do niego dostęp (serwer CI reaguje na zmiany w repozytorium kodu i uruchamia proces budowania)**
 - [ ] **Dokumentacja generuje się w sposób automatyczny podczas budowy oprogramowania**
 - [ ] **Przynajmniej 1 (ew. 3, 5) klasa / interfejs posiada pełną dokumentację techniczną (javadoc, itp.)**
 - [x] **Skonfigurowano środowisko do zarządzania rejestrem produktu i rejestrem sprintu, prowadzący ma do niego dostęp (np. Github Issues, Github Projects, Trello)**
