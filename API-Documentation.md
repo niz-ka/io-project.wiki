@@ -7,7 +7,15 @@ Read scenario and return it as response
 #### Response
 | Code | Description |
 |:---:| --- |
+| 200 | Returns <a href="#scenario-model">scenario</a> identical to passed in POST request |
 | 405 | Method not allowed |
+| 415 | Content-type header is not application/json |
+
+#### Example
+```bash
+curl -v -X POST -H 'Content-type: application/json' http://localhost:8080/api/scenario -d @scenario.json
+```
+
 
 
 
