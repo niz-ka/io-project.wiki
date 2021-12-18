@@ -33,8 +33,22 @@ Count keywords in scenario
 curl -v -X POST -H 'Content-type: application/json' http://localhost:8080/api/scenario/keywords -d @scenario.json
 ```
 
+## Steps
+### POST /api/scenario/steps
+Count steps in scenario
+#### Parameters
+* <a href="#scenario-model">scenario</a> (required) - scenario passed in request body
+#### Response
+| Code | Description |
+|:---:| --- |
+| 200 | Returns <a href="#steps-count">steps count</a> message with number of steps in scenario |
+| 405 | Method not allowed |
+| 415 | Content-type header is not application/json |
 
-
+#### Example
+```bash
+curl -v -X POST -H 'Content-type: application/json' http://localhost:8080/api/scenario/steps -d @scenario.json
+```
 
 # Models
 ## Scenario Model
@@ -76,6 +90,11 @@ curl -v -X POST -H 'Content-type: application/json' http://localhost:8080/api/sc
 }
 ```
 
-
+## Steps Count
+```json
+{
+  "numberOfSteps": 0, (integer)
+}
+```
 
 
