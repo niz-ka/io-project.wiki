@@ -2,8 +2,12 @@
 ## Scenario
 ### POST /api/scenario
 Read scenario and return it as response
-#### Params
-* <a href="#scenario-model">scenario</a>
+#### Parameters
+* <a href="#scenario-model">scenario</a> (required) - scenario passed in request body
+#### Response
+| Code | Description |
+|:---:| --- |
+| 405 | Method not allowed |
 
 
 
