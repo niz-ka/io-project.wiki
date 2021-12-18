@@ -16,6 +16,23 @@ Read scenario and return it as response
 curl -v -X POST -H 'Content-type: application/json' http://localhost:8080/api/scenario -d @scenario.json
 ```
 
+## Keywords
+### POST /api/scenario/keywords
+Count keywords in scenario
+#### Parameters
+* <a href="#scenario-model">scenario</a> (required) - scenario passed in request body
+#### Response
+| Code | Description |
+|:---:| --- |
+| 200 | Returns <a href="#keywords-count">keywords count</a> message with number of keywords in scenario |
+| 405 | Method not allowed |
+| 415 | Content-type header is not application/json |
+
+#### Example
+```bash
+curl -v -X POST -H 'Content-type: application/json' http://localhost:8080/api/scenario/keywords -d @scenario.json
+```
+
 
 
 
@@ -51,6 +68,14 @@ curl -v -X POST -H 'Content-type: application/json' http://localhost:8080/api/sc
   ]
 }
 ```
+
+## Keywords Count
+```json
+{
+  "keywords": 0, (integer)
+}
+```
+
 
 
 
