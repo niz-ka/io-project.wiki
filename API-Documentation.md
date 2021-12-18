@@ -40,28 +40,28 @@ curl -v -X POST -H 'Content-type: application/json' http://localhost:8080/api/sc
 ## Scenario Model
 ```json
 {
-  "title": "Dodanie książki",
+  "title": "Dodanie książki", (string)
   "actors": [
-    "Bibliotekarz"
+    "Bibliotekarz" (string)
   ],
   "systemActors": [
-    "System"
+    "System" (string)
   ],
   "steps": [
     {
-      "name": "Wyświetla się fomularz",
-      "childrenSteps": null
+      "name": "Wyświetla się fomularz", (string)
+      "childrenSteps": null (array|null)
     },
     {
-      "name": "IF: Bibliotekarz pragnie dodać egzemplarz książki",
+      "name": "IF: Bibliotekarz pragnie dodać egzemplarz książki", (string)
       "childrenSteps": [
         {
-          "name": "Bibliotekarz wybiera opcję definiowania egzemplarzy",
-          "childrenSteps": null
+          "name": "Bibliotekarz wybiera opcję definiowania egzemplarzy", (string)
+          "childrenSteps": null (array|null)
         },
         {
-          "name": "System prezentuje zdefiniowane egzemplarze",
-          "childrenSteps": null
+          "name": "System prezentuje zdefiniowane egzemplarze", (string)
+          "childrenSteps": null (array|null)
         }
       ]
     }
