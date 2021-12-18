@@ -1,5 +1,13 @@
-# Models
+# API Reference
 ## Scenario
+### POST /api/scenario
+Read scenario and return it as response
+#### Params
+
+
+
+# Models
+## Scenario Model
 ```json
 {
   "title": "Dodanie książki",
@@ -30,3 +38,6 @@
   ]
 }
 ```
+
+
+
