@@ -45,9 +45,21 @@ Count steps in scenario
 | 405 | Method not allowed |
 | 415 | Content-type header is not application/json |
 
+## Actors
+### POST /api/scenario/actors
+Get invalid steps without actors at the beginning
+#### Parameters
+* <a href="#scenario-model">scenario</a> (required) - scenario passed in request body
+#### Response
+| Code | Description |
+|:---:| --- |
+| 200 | Returns <a href="#steps-count">steps count</a> message with number of steps in scenario |
+| 405 | Method not allowed |
+| 415 | Content-type header is not application/json |
+
 #### Example
 ```bash
-curl -v -X POST -H 'Content-type: application/json' http://localhost:8080/api/scenario/steps -d @scenario.json
+curl -v -X POST -H 'Content-type: application/json' http://localhost:8080/api/scenario/actors -d @scenario.json
 ```
 
 # Models
