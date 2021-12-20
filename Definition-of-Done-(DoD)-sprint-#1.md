@@ -7,9 +7,9 @@
 - [x] **Dokumentacja generuje się w sposób automatyczny podczas budowy oprogramowania**
 - [x] **Przynajmniej 1 (ew. 3, 5) klasa / interfejs posiada pełną dokumentację techniczną (javadoc, itp.)**
 - [x] **Skonfigurowano środowisko do zarządzania rejestrem produktu i rejestrem sprintu, prowadzący ma do niego dostęp (np. Github Issues, Github Projects, Trello)**
-- [ ] W programie użyto biblioteki SL4J do logowania wykonania na poziomie DEBUG i INFO
+- [x] W programie użyto biblioteki SL4J do logowania wykonania na poziomie DEBUG i INFO
 - [ ] Zaprojektowano model klas (dla wlasnych klas, jeśli więcej niż 10 to ograniczyć do najważniejszych klas) z wykorzystaniem diagramu klas UML i umieszczono go w repozytorium lub na wiki projektu
-- [ ] **Podczas implementacji wykorzystano sugerowany wzorzec projektowy w proponowanym zakresie: Scenario Quality Checker - Wizytator będzie użyty do analizy scenariuszy i pod-scenariuszy**
+- [x] **Podczas implementacji wykorzystano sugerowany wzorzec projektowy w proponowanym zakresie: Scenario Quality Checker - Wizytator będzie użyty do analizy scenariuszy i pod-scenariuszy**
 
 ## Prowadzenie projektu
 - [x] Wprowadzono rejestr produktu do narzędzia zarządzania (np. Trello)
@@ -17,5 +17,5 @@
 - [x] Dodano zadania do poszczególnych elementów rej. produktu realizowanych w sprincie
 
 ## Wartość biznesowa
-- [ ] Inkrement zawiera implementację elementów rejestru produktu o wartości 2 BV
-- [ ] Inkrement zawiera implementację elementów rejestru produktu o wartości 4 BV
+- [x] Inkrement zawiera implementację elementów rejestru produktu o wartości 2 BV
+- [x] Inkrement zawiera implementację elementów rejestru produktu o wartości 4 BV
