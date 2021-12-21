@@ -109,4 +109,15 @@ curl -v -X POST -H 'Content-type: application/json' http://localhost:8080/api/sc
 }
 ```
 
+## Invalid steps
+```json
+{
+  "steps": [
+    {
+      "name": "Wyświetla się fomularz", (string)
+      "childrenSteps": null (array|null)
+    }
+  ]
+}
+```
 
