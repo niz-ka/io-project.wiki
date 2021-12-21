@@ -1,0 +1,1 @@
+![UML diagram](https://github.com/niz-ka/io-project/blob/main/uml.png)
