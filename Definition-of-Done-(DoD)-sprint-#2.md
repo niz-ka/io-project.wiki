@@ -5,7 +5,7 @@
 - [x] **Aplikacja buduje się w sposób automatyczny (kompilacja, stworzenie paczki do dystrybucji - np. jar)**
 - [x] **Skonfigurowano środowisko ciągłej integracji i prowadzący ma do niego dostęp (serwer CI reaguje na zmiany w repozytorium kodu i uruchamia proces budowania)**
 - [x] **Dokumentacja generuje się w sposób automatyczny podczas budowy oprogramowania**
-- [ ] `Przynajmniej 7 klas/interfejsów posiada pełną dokumentację techniczną (javadoc, itp.)`
+- [x] `Przynajmniej 7 klas/interfejsów posiada pełną dokumentację techniczną (javadoc, itp.)`
 - [x] **Skonfigurowano środowisko do zarządzania rejestrem produktu i rejestrem sprintu, prowadzący ma do niego dostęp (np. Github Issues, Github Projects, Trello)**
 - [x] W programie użyto biblioteki SL4J do logowania wykonania na poziomie DEBUG i INFO
 - [ ] Zaprojektowano model klas (dla wlasnych klas, jeśli więcej niż 10 to ograniczyć do najważniejszych klas) z wykorzystaniem diagramu klas UML i umieszczono go w repozytorium lub na wiki projektu
@@ -21,4 +21,4 @@
 - [ ] `Wdrożenie akcji naprawczych było monitorowane (np. pojawiły się zadania w sprint backlogu)`
 
 ## Wartość biznesowa
-- [ ] `Inkrement zawiera implementację elelementów rejestru produktu o wartości 7 BV`
+- [x] `Inkrement zawiera implementację elelementów rejestru produktu o wartości 7 BV`
