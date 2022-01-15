@@ -21,4 +21,4 @@
 - [ ] `Wdrożenie akcji naprawczych było monitorowane (np. pojawiły się zadania w sprint backlogu)`
 
 ## Wartość biznesowa
-- [x] `Inkrement zawiera implementację elelementów rejestru produktu o wartości 7 BV`
+- [ ] `Inkrement zawiera implementację elelementów rejestru produktu o wartości 7 BV`
