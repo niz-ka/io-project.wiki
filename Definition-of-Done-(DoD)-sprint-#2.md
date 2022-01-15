@@ -17,8 +17,8 @@
 - [x] Wprowadzono rejestr produktu do narzędzia zarządzania (np. Trello)
 - [x] Przeniesiono do rejestru sprintu elementy rej. produktu, które mają być zrealizowane w sprincie
 - [x] Dodano zadania do poszczególnych elementów rej. produktu realizowanych w sprincie
-- [ ] `Akcje naprawcze ze retrospektywy poprzedniego sprintu zostały spisane`
-- [ ] `Wdrożenie akcji naprawczych było monitorowane (np. pojawiły się zadania w sprint backlogu)`
+- [x] `Akcje naprawcze ze retrospektywy poprzedniego sprintu zostały spisane`
+- [x] `Wdrożenie akcji naprawczych było monitorowane (np. pojawiły się zadania w sprint backlogu)`
 
 ## Wartość biznesowa
 - [ ] `Inkrement zawiera implementację elelementów rejestru produktu o wartości 7 BV`
