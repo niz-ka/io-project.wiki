@@ -10,8 +10,8 @@
 - [x] W programie użyto biblioteki SL4J do logowania wykonania na poziomie DEBUG i INFO
 - [ ] Zaprojektowano model klas (dla wlasnych klas, jeśli więcej niż 10 to ograniczyć do najważniejszych klas) z wykorzystaniem diagramu klas UML i umieszczono go w repozytorium lub na wiki projektu
 - [x] **Podczas implementacji wykorzystano sugerowany wzorzec projektowy w proponowanym zakresie: Scenario Quality Checker - Wizytator będzie użyty do analizy scenariuszy i pod-scenariuszy**
-- [ ] `Stworzono min. 2 klasy testujące i 20 metod testujących (Stworzono min. 1 klasę testującą i 5 metod testujących)`
-- [ ] `Przetestowano przynajmniej 10 wywołań metod z zewnętrznych klas za pomocą mock objectów (Przetestowano przynajmniej 1 wywołań metod z zewnętrznych klas za pomocą mock objectów)`
+- [x] `Stworzono min. 2 klasy testujące i 20 metod testujących (Stworzono min. 1 klasę testującą i 5 metod testujących)`
+- [x] `Przetestowano przynajmniej 10 wywołań metod z zewnętrznych klas za pomocą mock objectów (Przetestowano przynajmniej 1 wywołań metod z zewnętrznych klas za pomocą mock objectów)`
 
 ## Prowadzenie projektu
 - [x] Wprowadzono rejestr produktu do narzędzia zarządzania (np. Trello)
